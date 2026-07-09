@@ -14,3 +14,6 @@ O diagnóstico pede por aspecto visual. É uma análise exploratória, não é n
 > 2. **Relação entre frete e satisfação:** Pedidos com frete caro ou entrega atrasada geram mais avaliações negativas?
 > 3. **Sazonalidade e tendência:** O volume tem sazonalidade? As notas pioram em picos?
 >
+
+## Código
+Todo o código foi feito utilizando Python e as bibliotecas típicas para uma sólida análise. 
